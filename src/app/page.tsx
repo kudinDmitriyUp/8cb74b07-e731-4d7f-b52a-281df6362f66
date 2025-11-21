@@ -19,12 +19,12 @@ export default function LandingPage() {
       defaultButtonVariant="text-stagger"
       defaultTextAnimation="entrance-slide"
       borderRadius="rounded"
-      contentWidth="wide"
-      sizing="normal"
-      background="subtle"
-      cardStyle="glass"
-      primaryButtonStyle="solid"
-      secondaryButtonStyle="outline"
+      contentWidth="medium"
+      sizing="medium"
+      background="circleGradient"
+      cardStyle="glass-elevated"
+      primaryButtonStyle="gradient"
+      secondaryButtonStyle="glass"
       showBlurBottom={false}
     >
       <div id="nav" data-section="nav">
